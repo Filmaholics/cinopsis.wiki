@@ -41,6 +41,5 @@ This page shows all the reviews the user have written so far.
 
 User are discourage from putting personal informations on their reviews as they are not deletable. 
 
-## Releasing Licensing 
+## [Releasing Licensing](https://github.com/Filmaholics/cinopsis.deploy/blob/master/LICENSE)
 
-[Releasing Licensing](https://github.com/Filmaholics/cinopsis.deploy/blob/master/LICENSE)
