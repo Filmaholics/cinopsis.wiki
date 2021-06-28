@@ -12,12 +12,14 @@ If the user does not have an account they can click on the blue register link wh
 
 [[https://github.com/Filmaholics/cinopsis.github.io/blob/main/reg.png]]
 
-The user will see the below page which is the landing page with a navigation bar. 
+The user will see the below page which is the landing page with a navigation bar.
+
 [[https://github.com/Filmaholics/cinopsis.github.io/blob/main/after.png]]
 
 ## Profile
 
-The profile page provides the user with their information which was entered upon registering. Users also have the option to edit their profile 
+The profile page provides the user with their information which was entered upon registering. Users also have the option to edit their profile.
+
 [[https://github.com/Filmaholics/cinopsis.github.io/blob/main/profile.png]]
 
 ## Browse Movie
